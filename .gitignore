@@ -1,0 +1,121 @@
+# ===========================================
+# VOS - Global .gitignore
+# ===========================================
+
+# -----------------------
+# OS Files
+# -----------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------
+# VS Code
+# -----------------------
+.vscode/
+.history/
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+logs/
+
+# -----------------------
+# Environment Files
+# -----------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------
+# Node / React / Tauri
+# -----------------------
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Tauri / Rust
+**/target/
+**/*.pdb
+
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -----------------------
+# Build Outputs
+# -----------------------
+build/
+out/
+release/
+debug/
+
+# -----------------------
+# Temporary Files
+# -----------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# -----------------------
+# Databases
+# -----------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# (We'll whitelist important ones later)
+
+# -----------------------
+# Secrets
+# -----------------------
+*.pem
+*.key
+*.crt
+
+# API keys
+secrets.json
+credentials.json
+
+# -----------------------
+# Generated AI Models
+# -----------------------
+models/
+checkpoints/
+
+# -----------------------
+# Package Managers
+# -----------------------
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -----------------------
+# Coverage
+# -----------------------
+coverage/
+.coverage
+htmlcov/
+
+# -----------------------
+# Misc
+# -----------------------
+.cache/
